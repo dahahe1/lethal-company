@@ -1,0 +1,22 @@
+{
+ "repo": "dahahe1/lethal-company",
+ "home": "a44eeba272801d062f760285e7d6514cfc6e67e2",
+ "entry": "https://cdn.jsdelivr.net/gh/dahahe1/lethal-company@a44eeba272801d062f760285e7d6514cfc6e67e2/index.html",
+ "shards": {
+  "s00": "a44eeba272801d062f760285e7d6514cfc6e67e2",
+  "s01": "7cdd8108354767447504a85086990fe5a359e14f",
+  "s02": "2b1a1f357783b03f93ee10555ef8149fe6e0d605",
+  "s03": "fe9eddd302ea7a038bc1d652a2242501ac3d2bbb",
+  "s04": "d783af5c6c71b63e8c19d3d9fa8d94ab3f73c043",
+  "s05": "5809e15d1c2a18b8c82100b21a91f51f85725e3a",
+  "s06": "6b31b49247961b3183bbd0ea6cd263ce825ae415",
+  "s07": "e3c1a05edb5ea14b138716d7f7793e07ac2b06f4",
+  "s08": "37709e09012dd7125d827befbaffa105bdc0e11c",
+  "s09": "93d195f44255e4e6e0216b55a5ff10b1caa5fc5c",
+  "s10": "31156b452c685ade4317d1245c47a741c8516a9a",
+  "s11": "d43d3df3b1b5e199f5b32d2c4deffc9afb919343",
+  "s12": "314c75ad72d2122945ef0548f016e4fbf361c320"
+ },
+ "bytes": 436561407,
+ "plan": "8c86807f2e235bdf965ef3893615d56cd5422f540cc983004dbf2f9b2a0debd2"
+}
