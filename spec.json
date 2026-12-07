@@ -1,0 +1,9 @@
+{
+  "repo": "dahahe1/lethal-company",
+  "tagPrefix": "s",
+  "sources": [ { "github": "larpinguser/lethal", "ref": "ff269715342adef92e628a189a987f1a493b642d", "exclude": ["^index[.]html$"] } ],
+  "add": { "index.html": "index.html" },
+  "patch": { "index.html": [ ["var JSDELIVR_BASE = \"https://cdn.jsdelivr.net/gh/\" + GH_USER + \"/\" + GH_REPO + \"@\" + GH_BRANCH + \"/\" + GH_PATH;", "var JSDELIVR_BASE = new URL(GH_PATH, document.baseURI).href;"] ] },
+  "pages": ["index.html"],
+  "home": ["^build/Build/[^/]+[.]js$"]
+}
